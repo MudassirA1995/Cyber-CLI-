@@ -1,19 +1,7 @@
 """
 CYBER CLI — Defense Node Grid Command Module (commands/grid_code.py)
 ====================================================================
-Interactive 4x2 SOC Defense Infrastructure Grid showing 8 live security nodes
-with animated traffic waveforms, segmented load bars, and threat simulation.
 
-Plugin metadata:
-    COMMAND_NAME = "grid"
-    ALIASES      = ["nodes", "net", "matrix"]
-    HOTKEY       = F3
-
-Controls inside Grid screen:
-    1 - 8 / Click : Select a defense node
-    SPACE         : Trigger a simulated threat / anomaly sweep
-    X             : Isolate / restore the selected node
-    R             : Reset all nodes to NOMINAL
 """
 
 import math
