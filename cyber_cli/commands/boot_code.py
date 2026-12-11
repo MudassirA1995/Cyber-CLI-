@@ -1,16 +1,7 @@
 """
 CYBER CLI — Bootup Sequence Command Module (commands/boot_code.py)
 ==================================================================
-The 5-stage razor-sharp CYBER CLI retro CRT bootup sequence, enhanced with
-a procedural Weyland-Yutani / MU/TH/UR 9000 (Alien: Romulus style) analog &
-electromechanical sound synthesizer — pure Python stdlib + pygame.mixer.
 
-Drop into `cyber_cli/commands/boot_code.py` (also runnable standalone).
-
-Plugin metadata:
-    COMMAND_NAME = "boot"
-    ALIASES      = ["bootup", "init"]
-    HOTKEY       = F2
 """
 
 import array
