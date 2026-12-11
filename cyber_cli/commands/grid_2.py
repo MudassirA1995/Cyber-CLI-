@@ -1,27 +1,7 @@
 """
 CYBER CLI — Animated Server Fleet Grid Module (commands/grid_2.py)
 ==================================================================
-Drop this file into `cyber_cli/commands/` — no changes to `app_code.py` needed.
-Restart `app_code.py` (or type `reload`) and run `grid_2` (or press F10).
 
-Features:
-    - 4x3 animated grid of 12 distinct servers; each square renders a custom
-      live animated schematic depicting that specific server's architecture:
-        * Firewall packet barrier, Spine Switch crossbar, IAM verification ring,
-          SIEM log ingestion bars, Neural GRU graph, K8s container pods,
-          SQL cluster cylinders, NVMe drive sleds, HSM crypto vault,
-          DNS radar sweep, Liquid Cooling turbines, and PSU/UPS waveform.
-    - Interactive selection (click any server tile or use Arrow keys / TAB)
-    - Right-hand live server inspector with rolling sparkline & fleet event log
-    - Interactive Ping (`P`) and Alert/Failover simulation (`A`)
-
-Controls inside Grid 2 screen:
-    ARROWS / CLICK : Select server square in the 4x3 grid
-    TAB            : Cycle to next server
-    P              : Ping selected server (triggers pulse + telemetry reply)
-    A              : Trigger / clear a simulated server alert on selected node
-    SPACE          : Pause / resume animations
-    R              : Reset all servers to nominal state
 """
 
 import math
