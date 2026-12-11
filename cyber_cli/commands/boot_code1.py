@@ -1,8 +1,7 @@
 """
 CYBER CLI — Alternate Bootup Command Module (commands/boot_code1.py)
 ====================================================================
-Drop this file into `cyber_cli/commands/` — no changes to `app_code.py` needed.
-Type `reload` (or restart `app_code.py`), then run `boot1` / `boot_code1` or press F4.
+
 """
 
 import array
