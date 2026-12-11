@@ -1,0 +1,12 @@
+{
+  "0": "Brute Force",
+  "1": "Config Drift / Tampering",
+  "2": "DDoS",
+  "3": "Data Exfiltration",
+  "4": "Lateral Movement",
+  "5": "Malware Execution",
+  "6": "Normal",
+  "7": "Port Scanning / Recon",
+  "8": "Privilege Escalation",
+  "9": "SQL Injection"
+}
