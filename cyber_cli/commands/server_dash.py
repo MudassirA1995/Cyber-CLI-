@@ -1,27 +1,7 @@
 """
 CYBER CLI — Server System Wireframe Schematic Dashboard (commands/server_dash.py)
 =================================================================================
-Drop this file into `cyber_cli/commands/` — no changes to `app_code.py` needed.
-Restart `app_code.py` (or type `reload`) and run `server_dash` (or press F9).
 
-Features:
-    - Real-time 3D wireframe animated schematic of a 42U server rack system:
-        * Structural 42U rack cabinet & CAD coordinate floor grid
-        * 6 modular bays: Edge Switch, Compute Blades A/B, NVMe SAN,
-          Liquid Cooling Manifold (with 3D rotating turbine fans), and Redundant PSU
-        * Animated fiber-optic data packets & coolant conduit flow
-        * Sweeping vertical laser scan plane & CAD callout leader lines
-        * Smooth Exploded View (`X`) to separate bays for internal inspection
-    - Interactive 6-bay subsystem inspector (click rows or press 1–6 / TAB)
-    - Dual-trace backplane throughput & thermal oscilloscope
-
-Controls inside Server Dash screen:
-    SPACE       : Toggle auto-orbit
-    V           : Cycle camera view (ORBIT / ISO FRONT / SIDE / TOP-DOWN)
-    X           : Toggle Exploded Schematic View
-    1 - 6 / TAB : Focus & inspect a specific server bay (0 = All Systems)
-    ARROWS/DRAG : Manually rotate wireframe schematic
-    R           : Reset camera, view & telemetry
 """
 
 import math
