@@ -1,18 +1,7 @@
 """
 CYBER CLI — Firewall Status Video Feed Module (commands/fire_stat.py)
 =====================================================================
-Drop this file into `cyber_cli/commands/` — no changes to `app_code.py` needed.
-Place `fire_stat.mp4` (or .mov / .avi / .mkv / .webm) in the SAME directory
-as `app_code.py`, then restart `app_code.py` (or type `reload`) and run
-`fire_stat` (or press F7).
 
-Requires:
-    pip install pygame opencv-python
-
-Controls inside Fire Stat screen:
-    SPACE : Pause / resume video playback
-    R     : Restart video from beginning
-    F     : Toggle Fit vs Fill framing
 """
 
 import math
