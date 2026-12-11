@@ -1,21 +1,7 @@
 """
 CYBER CLI — Neural Attack Predictor Module (commands/attack_p.py)
 =================================================================
-Drop this file into `cyber_cli/commands/` — no changes to `app_code.py` needed.
-Restart `app_code.py` (or type `reload`) and run `attack_p` (or press F8).
 
-Features:
-    - Live SIEM & SCM log stream (syslog, CEF, key-value, bracketed formats;
-      auto-reads `data/scm_siem_logs_dataset.csv` if present in app folder)
-    - Animated 4-layer Neural Network (Bi-GRU / Bi-LSTM) with live signal pulses
-    - Predicted attack callout with confidence, severity & SOC mitigation
-    - Animated softmax class probability bar chart + rolling probability graph
-
-Controls inside Attack Predictor screen:
-    M     : Switch selected model (Bi-GRU <-> Bi-LSTM)
-    N     : Analyze next SIEM/SCM log event immediately
-    SPACE : Pause / resume live inference stream
-    R     : Reset graphs & inference history
 """
 
 import csv
